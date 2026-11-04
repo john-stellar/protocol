@@ -19,5 +19,13 @@ network.
 
 Please see the contribution process outlined in [the ecosystem folder](ecosystem/README.md).
 
+# Proposed STP Contribution Process
+
+Stellar Tokenomics Proposals (STPs) are a suggested documentation process for native-lumen economic
+policy, not an adopted authority to change consensus rules or direct funds. See the
+[proposed STP process](lumens/README.md) and [draft template](stp-template.md). Any STP requiring
+protocol changes must separately follow the CAP process; any allocation of funds controlled by an
+external entity requires that entity's authorization.
+
 Please run `./bin/prettier.sh` or `yarn sep-prettify` (if your OS doesn't have sh) before submitting
 your PR.
